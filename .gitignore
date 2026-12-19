@@ -3,3 +3,20 @@
 __pycache__/
 *.pyc
 .streamlit/secrets.toml
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Operating system
+.DS_Store
+Thumbs.db
